@@ -1,11 +1,1 @@
-{
- "area": "山梨県南都留郡山中湖村平野",
- "imageUrl": "https://raw.githubusercontent.com/potao06/sanpo-wallpaper/main/sanpo-photo.jpg",
- "lat": 35.4082705,
- "lon": 138.8786942,
- "next": "バスで忍野八海へ向かい、到着したら8つの湧水池を巡る",
- "note": "ホテル清渓をチェックアウトし、旭日丘バス停から忍野八海へ移動開始。清夏は左手でバス停看板を指さし、リーリヤは看板を見上げる。写真は実写にツーショットを生成合成。",
- "place": "山中湖旭日丘バス停",
- "reportNo": 507,
- "updatedAt": "2026-12-13T10:28:42+09:00"
-}
+{"area":"山梨県南都留郡忍野村忍草","imageUrl":"https://raw.githubusercontent.com/potao06/sanpo-wallpaper/main/sanpo-photo.jpg","lat":35.4600674,"lon":138.8324749,"next":"8つの池を巡りながら、そば処さくらやで昼食とまる天のつまみ食い","note":"バスで忍野八海に到着し、湧池のほとりで8つの池巡りを開始。清夏は左手で池の魚を指さし、リーリヤはしゃがんで池を覗き込む。写真は実写にツーショットを生成合成。","place":"忍野八海","reportNo":508,"updatedAt":"2026-12-13T11:28:42+09:00"}
