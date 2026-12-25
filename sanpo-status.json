@@ -1,1 +1,11 @@
-{"area": "東京都八王子市", "imageUrl": "https://raw.githubusercontent.com/potao06/sanpo-wallpaper/main/sanpo-photo.jpg", "lat": 35.625776, "lon": 139.250278, "next": "1号路をもう少し上って高尾山山頂（標高599m）を目指す。", "note": "高尾山駅から1号路を約1.1km歩いて薬王院に到着。大本堂前で天狗像としめ縄を眺めながら参拝中。写真は実写にツーショットを生成合成。", "place": "高尾山薬王院", "reportNo": 656, "updatedAt": "2026-12-25T10:28:42+09:00"}
+{
+  "area": "東京都八王子市",
+  "imageUrl": "https://raw.githubusercontent.com/potao06/sanpo-wallpaper/main/sanpo-photo.jpg",
+  "lat": 35.6252,
+  "lon": 139.2438,
+  "next": "山頂の茶屋で温かいおそばのお昼にして少し休み、下りのルートを決める。",
+  "note": "薬王院から1号路を約750m歩いて高尾山山頂（標高599m）に到着。東屋と見晴らしの広場で市街地と山並みを眺望中。写真は実写にツーショットを生成合成。",
+  "place": "高尾山山頂",
+  "reportNo": 657,
+  "updatedAt": "2026-12-25T11:28:42+09:00"
+}
