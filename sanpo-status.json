@@ -1,11 +1,1 @@
-{
- "area": "東京都八王子市",
- "imageUrl": "https://raw.githubusercontent.com/potao06/sanpo-wallpaper/main/sanpo-photo.jpg",
- "lat": 35.6325,
- "lon": 139.2699,
- "next": "参道を清滝駅方面へ歩き、店をのぞきながらケーブルカーに乗るか歩いて登るか決める。",
- "note": "高尾駅北口から甲州街道沿いを約1.9km歩いて高尾山口駅へ到着。木の駅舎と参道の入口を眺め中。写真は実写にツーショットを生成合成。",
- "place": "高尾山口駅",
- "reportNo": 654,
- "updatedAt": "2026-12-25T08:28:42+09:00"
-}
+{"area":"東京都八王子市","imageUrl":"https://raw.githubusercontent.com/potao06/sanpo-wallpaper/main/sanpo-photo.jpg","lat":35.631,"lon":139.2566,"next":"駅前で少し休んでから、山頂まで歩くか薬王院に寄るか決める。","note":"高尾山口駅から参道を約300m歩いて清滝駅へ、ケーブルカー（約6分・490円）で高尾山駅に到着。展望台で山並みと市街地の眺めを眺め中。写真は実写にツーショットを生成合成。","place":"高尾山駅（ケーブルカー）","reportNo":655,"updatedAt":"2026-12-25T09:28:42+09:00"}
