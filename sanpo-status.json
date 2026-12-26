@@ -1,1 +1,11 @@
-{"area": "東京都八王子市", "imageUrl": "https://raw.githubusercontent.com/potao06/sanpo-wallpaper/main/sanpo-photo.jpg", "lat": 35.6313166, "lon": 139.3309716, "next": "駅前で少し休んでから、みなみ野の住宅街を南へ歩くか横浜線で次のエリアへ出るか2人で決める", "note": "片倉城跡公園から国道16号経由で徒歩約1.7kmで八王子みなみ野駅に到着し、駅前広場でガラスのアーチ駅舎を眺め中。写真は実写にツーショットを生成合成。", "place": "八王子みなみ野駅", "reportNo": 676, "updatedAt": "2026-12-26T13:28:42+09:00"}
+{
+  "area": "神奈川県相模原市",
+  "imageUrl": "https://raw.githubusercontent.com/potao06/sanpo-wallpaper/main/sanpo-photo.jpg",
+  "lat": 35.5949487,
+  "lon": 139.3449935,
+  "next": "橋本駅前を眺めてから、南口側の商店街へ進むか相模線で次の町へ出るか2人で決める",
+  "note": "八王子みなみ野駅から相原高校前通経由で徒歩約5.0kmで橋本駅に到着し、駅入口前で駅舎を眺め中（東京都から神奈川県へ越境）。写真は実写にツーショットを生成合成。",
+  "place": "橋本駅",
+  "reportNo": 677,
+  "updatedAt": "2026-12-26T14:28:42+09:00"
+}
