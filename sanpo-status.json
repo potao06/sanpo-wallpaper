@@ -1,11 +1,1 @@
-{
-  "area": "東京都世田谷区",
-  "imageUrl": "https://raw.githubusercontent.com/potao06/sanpo-wallpaper/main/sanpo-photo.jpg",
-  "lat": 35.6615848,
-  "lon": 139.6668918,
-  "next": "南口商店街をのぞいて古着屋さんを1軒だけ見るか、ミカン下北のほうへ進むか2人で決める",
-  "note": "三軒茶屋駅から茶沢通りを歩いて下北沢駅に到着し、ガラス張りの駅舎と南西口広場、細い路地を眺めているところ。写真は実写にツーショットを生成合成。",
-  "place": "下北沢駅",
-  "reportNo": 711,
-  "updatedAt": "2026-12-28T14:28:42+09:00"
-}
+{"area":"東京都渋谷区","imageUrl":"https://raw.githubusercontent.com/potao06/sanpo-wallpaper/main/sanpo-photo.jpg","lat":35.6719382,"lon":139.6889396,"next":"代々木公園の西門の方へ進むか、代々木八幡駅から小田急線に乗るか2人で決める","note":"下北沢駅から井の頭通りを歩いて代々木八幡宮に到着し、石の鳥居と石燈籠、木々に囲まれた参道を眺めているところ。写真は実写にツーショットを生成合成。","place":"代々木八幡宮","reportNo":712,"updatedAt":"2026-12-28T15:28:42+09:00"}
