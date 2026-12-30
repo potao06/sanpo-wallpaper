@@ -1,1 +1,11 @@
-{"area": "東京都渋谷区", "imageUrl": "https://raw.githubusercontent.com/potao06/sanpo-wallpaper/main/sanpo-photo.jpg", "lat": 35.6863, "lon": 139.7005, "next": "新宿エリアで今夜の宿を決めて、22時台には宿に戻って就寝準備をする", "note": "新宿駅南口・バスタ新宿前から南へ歩いて新宿サザンテラスに到着し、夕ごはんを済ませて歩行者デッキのイルミネーションを眺めているところ。写真は実写にツーショットを生成合成。", "place": "新宿サザンテラス", "reportNo": 714, "updatedAt": "2026-12-30T19:28:42+09:00"}
+{
+  "area": "東京都新宿区",
+  "imageUrl": "https://raw.githubusercontent.com/potao06/sanpo-wallpaper/main/sanpo-photo.jpg",
+  "lat": 35.6896,
+  "lon": 139.6917,
+  "next": "西新宿のホテルでチェックインし、22時台には部屋で就寝準備をする",
+  "note": "新宿サザンテラスから都庁通り経由で徒歩約1.3kmで東京都庁前に到着し、都民広場で双塔を見上げて今夜の宿を西新宿のホテル街に決めたところ。写真は実写にツーショットを生成合成。",
+  "place": "東京都庁前・西新宿",
+  "reportNo": 715,
+  "updatedAt": "2026-12-30T20:28:42+09:00"
+}
