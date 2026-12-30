@@ -1,11 +1,1 @@
-{
-  "area": "東京都新宿区",
-  "imageUrl": "https://raw.githubusercontent.com/potao06/sanpo-wallpaper/main/sanpo-photo.jpg",
-  "lat": 35.6899,
-  "lon": 139.6945,
-  "next": "今夜は京王プラザホテルに宿泊。明朝07:00台に朝の様子から報告を再開する",
-  "note": "東京都庁前から徒歩約400mで京王プラザホテルに到着しチェックイン。今夜はここで宿泊し、22時台には部屋で就寝準備をする。写真は実写にツーショットを生成合成。",
-  "place": "京王プラザホテル新宿",
-  "reportNo": 716,
-  "updatedAt": "2026-12-30T21:28:42+09:00"
-}
+{"area":"東京都新宿区","imageUrl":"https://raw.githubusercontent.com/potao06/sanpo-wallpaper/main/sanpo-photo.jpg","lat":35.6899,"lon":139.6945,"next":"今夜は京王プラザホテルに宿泊。明朝07:00台に朝の様子から報告を再開する","note":"京王プラザホテルの客室で就寝準備中。窓から新宿の夜景を眺めて今日の散策を締めくくった。写真は実写にツーショットを生成合成。","place":"京王プラザホテル新宿（客室）","reportNo":717,"updatedAt":"2026-12-30T22:28:42+09:00"}
